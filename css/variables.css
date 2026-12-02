@@ -1,0 +1,9 @@
+/* Paleta da Juliana: marrom e bege do consultório */
+:root {
+  --brand: #6e5646; --brand-strong: #574334; --brand-deep: #3e2f24; --gold: #efdcc4; --accent: #c49a6c; --wine: #261c15; --wine-deep: #19120d;
+  --bg-1: #fbfaf8; --bg-2: #f5f0ea; --bg-3: #e9e0d5; --bg-4: #574334; --bg-5: #47362a; --bg-6: #3e2f24; --bg-7: #2a2018;
+  --text: #261e18; --text-muted: #5a4d43; --text-on-dark: #fbf8f6; --text-on-dark-muted: #e9ddd0; --line: #ece5dc;
+  --font-title: 'Cormorant Garamond', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}
